@@ -138,6 +138,7 @@ Every alias in `git-lga.gitconfig`. Use them as `git <alias>`, or as the shell a
 | `wt` | `git worktree` |
 | `wta` | `git worktree add` |
 | `wtaf` | `git worktree add --force` |
+| `wtab` | `git worktree add -b` |
 | `wtl` | `git worktree list` |
 | `wtm` | `git worktree move` |
 | `wtmf` | `git worktree move --force` |

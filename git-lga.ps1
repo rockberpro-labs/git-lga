@@ -102,6 +102,7 @@ function gsts { git sts @args }
 function gwt  { git wt @args }
 function gwta { git wta @args }
 function gwtaf { git wtaf @args }
+function gwtab { git wtab @args }
 function gwtl { git wtl @args }
 function gwtm { git wtm @args }
 function gwtmf { git wtmf @args }
@@ -181,7 +182,7 @@ $GitLgaFns = @(
     'gmg','gmga','gmgc','gmgs','grb','grba','grbc','grbi','grbo','grbs',
     'gsth','gsthc','gsthd','gsthl','gstho','gsthp','gstha','gsths','gsthu',
     'gst','gsts',
-    'gwt','gwta','gwtaf','gwtl','gwtm','gwtmf','gwtp','gwtr','gwtrf',
+    'gwt','gwta','gwtaf','gwtab','gwtl','gwtm','gwtmf','gwtp','gwtr','gwtrf',
     'gbs','gbsb','gbsg','gbsr','gbss','grl','gsm','gsmu',
     'gbl','gcfg','gcfgl','gcln','gclnf','gclnfd','gclo','gchp','gchpa','gchpc','gchps',
     'gds','ggp','gin','grt','grtv','grv','grva','grvc','gtg','gtgd','gtgf','gtgl','grst','grsth','grsts'
