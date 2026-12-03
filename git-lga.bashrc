@@ -103,6 +103,7 @@ alias gsts='git sts'
 alias gwt='git wt'
 alias gwta='git wta'
 alias gwtaf='git wtaf'
+alias gwtab='git wtab'
 alias gwtl='git wtl'
 alias gwtm='git wtm'
 alias gwtmf='git wtmf'
@@ -283,6 +284,7 @@ if declare -f __git_complete > /dev/null 2>&1; then
     _lga_complete gwt  _git_worktree
     _lga_complete gwta _git_worktree
     _lga_complete gwtaf _git_worktree
+    _lga_complete gwtab _git_worktree
     _lga_complete gwtl _git_worktree
     _lga_complete gwtm _git_worktree
     _lga_complete gwtmf _git_worktree

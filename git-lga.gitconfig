@@ -112,6 +112,7 @@
     wt  = worktree
     wta = worktree add
     wtaf = worktree add --force
+    wtab = worktree add -b
     wtl = worktree list
     wtm = worktree move
     wtmf = worktree move --force
